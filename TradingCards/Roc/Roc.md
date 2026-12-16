@@ -1,7 +1,8 @@
 ---
 title: "Roc"
-image: "/TradingCards/Roc/PIA03540~orig.jpg"
+image: "/TradingCards/Roc/PIA03540~orig.webp"
 ---
+
 # Roc
 
 ### General:

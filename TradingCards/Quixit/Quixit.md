@@ -1,3 +1,8 @@
+---
+title: "Quixit"
+image: "/TradingCards/Quixit/Indian-wolf.webp"
+---
+
 # Quixit
 
 ### General:

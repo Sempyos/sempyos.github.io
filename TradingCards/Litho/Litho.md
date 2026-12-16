@@ -1,3 +1,8 @@
+---
+title: "Litho"
+image: "/TradingCards/Litho/KatAoW.webp"
+---
+
 # Litho
 
 ### General:

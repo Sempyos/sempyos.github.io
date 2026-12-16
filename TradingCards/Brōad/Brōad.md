@@ -1,3 +1,8 @@
+---
+title: "Brōad"
+image: "/TradingCards/Brōad/Brōad.webp"
+---
+
 # Brōad
 
 ### General:

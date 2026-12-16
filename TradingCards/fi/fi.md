@@ -1,3 +1,8 @@
+---
+title: "fi"
+image: "/TradingCards/fi/PIA17255~orig.webp"
+---
+
 # fi
 
 ### General:

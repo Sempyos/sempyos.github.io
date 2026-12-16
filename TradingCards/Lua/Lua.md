@@ -1,3 +1,8 @@
+---
+title: "Lua"
+image: "/TradingCards/Lua/Lua.webp"
+---
+
 # Lua
 
 ### General:
