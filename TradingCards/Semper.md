@@ -1,3 +1,7 @@
+---
+title: "Soup"
+image: "/TradingCards/Soup.webp"
+---
 # Semper
 
 ### General:
