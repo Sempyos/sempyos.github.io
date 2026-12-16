@@ -1,3 +1,6 @@
+---
+image: ./PIA03540~orig.jpg
+---
 # Roc
 
 ### General:
