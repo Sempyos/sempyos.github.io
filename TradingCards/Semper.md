@@ -11,7 +11,7 @@
 - **Sex:** Male
 - **Gender:** ∅
 - **Sexuality:** ∅
-- **Special:** Dissociative Identity Disorder System
+- **Special:** Dissociative Identity Disorder (DID) System (Undiagnosed)
 
 ### Headmates:
 - [Brōad](./Brōad/Brōad.html)
@@ -23,6 +23,6 @@
 - [Roc](./Roc/Roc.html)
 
 ### Misc:
-- Transient Creatures Of A Shared Space
+- Transient Creatures Of A Drifted Shared Space
 
 > © 2026 Soup (System) ~ [Host]

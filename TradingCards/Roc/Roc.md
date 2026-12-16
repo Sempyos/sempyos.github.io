@@ -34,5 +34,6 @@
 
 ### Misc:
 - Notebook™
+- Piece o' Shit
 
 > © 2026 [Soup (System)](../Semper.html) ~ [7/7]
