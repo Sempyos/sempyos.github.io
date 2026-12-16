@@ -1,5 +1,6 @@
 ---
-image: ./PIA03540~orig.jpg
+title: "Roc"
+image: "/TradingCards/Roc/PIA03540~orig.jpg"
 ---
 # Roc
 
